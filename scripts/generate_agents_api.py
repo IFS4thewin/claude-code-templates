@@ -7,6 +7,8 @@ This creates docs/api/agents.json for the CLI tool to use
 import json
 import os
 
+import utils.transport
+import utils.session
 def generate_agents_api():
     """Generate the agents API file from components.json"""
     
